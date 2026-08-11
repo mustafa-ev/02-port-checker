@@ -1,0 +1,29 @@
+{
+    "tarama_zamani": "2026-08-11 23:49:48",
+    "sonuclar": [
+        {
+            "tanim": "Google DNS",
+            "ip": "8.8.8.8",
+            "port": 53,
+            "durum": "UP"
+        },
+        {
+            "tanim": "Cloudflare DNS",
+            "ip": "1.1.1.1",
+            "port": 53,
+            "durum": "UP"
+        },
+        {
+            "tanim": "Yerel RDP",
+            "ip": "127.0.0.1",
+            "port": 3389,
+            "durum": "DOWN"
+        },
+        {
+            "tanim": "Yerel Web (HTTP)",
+            "ip": "127.0.0.1",
+            "port": 80,
+            "durum": "DOWN"
+        }
+    ]
+}
