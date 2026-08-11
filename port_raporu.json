@@ -1,5 +1,5 @@
 {
-    "tarama_zamani": "2026-08-11 23:49:48",
+    "tarama_zamani": "2026-08-11 23:57:10",
     "sonuclar": [
         {
             "tanim": "Google DNS",
@@ -14,9 +14,9 @@
             "durum": "UP"
         },
         {
-            "tanim": "Yerel RDP",
+            "tanim": "Test Kapali Port",
             "ip": "127.0.0.1",
-            "port": 3389,
+            "port": 9999,
             "durum": "DOWN"
         },
         {
